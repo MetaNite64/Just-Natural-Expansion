@@ -176,7 +176,7 @@
         : 'https://cdn.jsdelivr.net/gh/dfsw/Cookies@main/cookieAge.js';
     var heavenlyUpgradesScriptUrl = BETA_MODE
         ? 'https://cdn.jsdelivr.net/gh/dfsw/Cookies@beta/Beta/heavenlyUpgrades.js'
-        : 'https://cdn.jsdelivr.net/gh/dfsw/Just-Natural-Expansion@main/heavenlyUpgrades.js';
+        : 'https://cdn.jsdelivr.net/gh/MetaNite64/Just-Natural-Expansion@hide-jne-heavenly-upgrade/heavenlyUpgrades.js';
 
     // Sprite sheet is already loaded (see top of file) by the time initializeMod() runs.
     if (!Game.JNE) Game.JNE = {};
