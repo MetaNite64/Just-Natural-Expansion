@@ -4976,9 +4976,8 @@
                 icon: [15, 7],
                 posX: -2222,
                 posY: -748,
-                require: [],
-                power: 5,
-                showIf: function() { return Game.Has('Unshackled You'); }
+                require: ['Unshackled You'],
+                power: 5
             });
 
             createHeavenlyUpgrade({
